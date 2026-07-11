@@ -1,0 +1,125 @@
+/* All Common CSS Start */
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+/* All Common CSS End */
+
+/* All Common CSS End */
+
+.container {
+    width: 1320px;
+    margin: 0 auto;
+}
+
+/* All Common CSS End */
+
+/* Header Part Start */
+#headerPart {
+    padding: 50px 0;
+    background: #363636;
+}
+
+.logoWithMenu {
+    display: flex !important;
+    align-items: center;
+}
+
+.logo {
+    width: 15%;
+}
+
+.menu {
+    width: 70%;
+}
+.icons {
+    width: 15%;
+}
+
+.menu ul {
+    display: flex;
+    column-gap: 35px;
+}
+
+.menu ul li {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Header Part End */
+
+.menu ul {
+    display: flex;
+    column-gap: 35px;
+}
+
+.menu ul li a {
+    font-size: 16px;
+    font-weight: 400;
+    color: #ddd;
+}
+
+.icons {
+    color: #ddd;
+    display: flex;
+    align-items: center;
+    column-gap: 1px;
+}
+
+.flexIcon {
+    font-size: 25px;
+    column-gap: 5px;
+    align-items: center;
+}
+
+
+.flexIcon {
+  font-size: 14px;
+}
+
+.flexIcon span {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* Header Part End */
+
+/* Banner Part Start */
+#bannerPart {
+  padding-top: 345px;
+  padding-bottom: 100px;
+  background: url(../images/banner\ 2.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Banner Part End */
+
+/* Header Part Start */
+/* Header Part End */
+/* Header Part End */
+/* Header Part End */
+/* Header Part End */
+/* Header Part Start */
+/* Header Part End */
+/* Header Part End */
+/* Header Part End */
+
+/* Header Part End */
+
+/* Header Part Start */
+/* Header Part End */
+/* Header Part Start */
+/* Header Part End */
+
+Header Part End */
+/* Header Part End */
